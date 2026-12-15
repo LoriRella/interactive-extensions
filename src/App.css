@@ -1,0 +1,164 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 24px 60px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f2535;
+  border: 1px solid #303747;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 50px;
+}
+
+.site-logo {
+  width: 180px;
+  filter: brightness(0) invert(1);
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.list-header h1 {
+  font-size: 34px;
+  margin: 0;
+  color: #fbfdfe;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+}
+
+.extensions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.extension-card {
+  background-color: #1f2535;
+  border: 1px solid #535868;
+  border-radius: 20px;
+  padding: 20px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.card-content img {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+}
+
+.card-content h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #fbfdfe;
+}
+
+.card-content p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #c7c7c7;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.button {
+  padding: 9px 16px;
+  border: 1px solid #535868;
+  border-radius: 25px;
+  background-color: transparent;
+  color: #fbfdfe;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.filters .button {
+  background-color: #2f364b;
+  font-size: 16px;
+  padding: 10px 20px;
+}
+
+.button:hover,
+.filters .button:hover {
+  background-color: #f25c54;
+  color: #091540;
+  border-color: #f25c54;
+}
+
+.filters .selected {
+  background-color: #f25c54;
+  color: #091540;
+  border-color: #f25c54;
+  font-weight: bold;
+}
+
+.button:focus-visible {
+  outline: 2px solid #f25c54;
+  outline-offset: 3px;
+}
+
+/* Tablet layout */
+
+@media (max-width: 1000px) {
+  .extensions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile layout */
+
+@media (max-width: 650px) {
+  .container {
+    padding: 20px 16px 40px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+    padding: 14px;
+  }
+
+  .list-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .list-header h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .extensions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .extension-card {
+    min-height: 190px;
+  }
+}
